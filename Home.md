@@ -115,6 +115,8 @@ WAITING FOR UPDATE
 
 ## API Documentation
 
+**All resource paths must start with ```/api/resource/course/```**
+
 ### Get Course Details
 ```
 GET /api/resource/course/:courseId

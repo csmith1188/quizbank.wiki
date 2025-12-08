@@ -108,9 +108,24 @@ The seeding system is designed to populate the database with initial data for co
    ```
 ***
 
-## Data Uploading
+## Bulk Upload
 
-WAITING FOR UPDATE
+Courses and Sections must be created manually.
+Units can be uploaded in bulk from an excel spreadsheet.
+
+**Example**
+
+<img width="1691" height="160" alt="image" src="https://github.com/user-attachments/assets/6a2ee0df-6af6-4293-a01e-cb8e2ee2f82c" />
+
+⚠️ Warning: Unit and task names are case-sensitive.
+
+Each question can have a maximum of 4 possible answers.
+
+Correct answer(s) can be represented by a letter (A–D), number (1–4), or Excel row label (E–H).
+For multiple-answer questions, correct answers are combined into a single string (e.g., AB3H).
+
+If no answers are provided, the question is treated as open-ended by default.
+
 ***
 
 ## API Documentation

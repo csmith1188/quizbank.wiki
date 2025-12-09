@@ -11,7 +11,7 @@ GET /api/resource/course/uid
 
 ### Pick Random Questions from a Course
 ```
-GET /api/resource/course/uid/?pick=:amount
+GET /api/resource/course/uid/?pick=amount
 ```
 
 ### List Sections in a Course

@@ -2,79 +2,81 @@
 
 **All resource paths must start with ```/api/resource/course/```**
 
+**The root of the resource path uses a unique ID (uid), while all nested resources use index-based identifiers. ```/api/resource/course/:courseUid/section/:sectionIdx/unit/:unitIdx/task/:taskIdx```**
+
 ### Get Course Details
 ```
-GET /api/resource/course/:courseId
+GET /api/resource/course/uid
 ```
 
 ### Pick Random Questions from a Course
 ```
-GET /api/resource/course/:courseId/?pick=:amount
+GET /api/resource/course/uid/?pick=:amount
 ```
 
 ### List Sections in a Course
 ```
-GET /api/resource/course/:courseId/section
+GET /api/resource/course/uid/section
 ```
 
 ### Get Section Details
 ```
-GET /api/resource/course/:courseId/section/:sectionId
+GET /api/resource/course/uid/section/idx
 ```
 
 ### Pick Random Questions from a Section
 ```
-GET /api/resource/course/:courseId/section/:sectionId/?pick=:amount
+GET /api/resource/course/uid/section/idx/?pick=:amount
 ```
 
 ### List Units in a Section
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit
+GET /api/resource/course/uid/section/idx/unit
 ```
 
 ### Get Unit Details
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId
+GET /api/resource/course/uid/section/idx/unit/idx
 ```
 
 **Multiple Units:** You can combine multiple units by separating their IDs with `+` signs:
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId1+unitId2+unitId3
+GET /api/resource/course/uid/section/idx/unit/idx+idx+idx
 ```
 
 ### Pick Random Questions from a Unit
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/?pick=:amount
+GET /api/resource/course/uid/section/idx/unit/idx/?pick=:amount
 ```
 
 **Multiple Units:** You can pick questions from multiple units by separating their IDs with `+` signs:
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId1+unitId2/?pick=:number
+GET /api/resource/course/uid/section/idx/unit/idx+idx+idx/?pick=:number
 ```
 
 ### List Tasks in a Unit
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/task
+GET /api/resource/course/uid/section/idx/unit/idx/task
 ```
 
 ### Get Task Details
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/task/:taskId
+GET /api/resource/course/uid/section/idx/unit/idx/task/idx
 ```
 
 **Multiple Tasks:** You can combine multiple tasks by separating their IDs with `+` signs:
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/task/:taskId1+taskId2+taskId3
+GET /api/resource/course/uid/section/idx/unit/idx/task/idx+idx+idx
 ```
 
 ### Pick Random Questions from a Task
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/task/:taskId/?pick=:amount
+GET /api/resource/course/uid/section/idx/unit/idx/task/idx/?pick=amount
 ```
 
 **Multiple Tasks:** You can pick questions from multiple tasks by separating their IDs with `+` signs:
 ```
-GET /api/resource/course/:courseId/section/:sectionId/unit/:unitId/task/:taskId1+taskId2/?pick=:amount
+GET /api/resource/course/uid/section/idx/unit/idx/task/idx+idx/?pick=amount
 ```
 
 ### Example Usage

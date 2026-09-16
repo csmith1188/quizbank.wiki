@@ -21,7 +21,8 @@ In your terminal, put this code in if running locally:
 
 ```
 npm install
-node db/database-init.js
+node db/init-db.js
+node db/migrate-all.js
 node app
 ```
 ***
